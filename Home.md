@@ -15,4 +15,4 @@ ESP32 で　わかりやすく書かれているドキュメント類を集め�
 
 *[本家Arduinoリファレンス](https://www.arduino.cc/reference/en/)
 
-*[ThinkerCadでのArduinoシミュレータ](https://www.tinkercad.com/things/fPVA5aitvQZ-dazzling-duup/editel?tenant=circuits)
+*[ThinkerCadでのArduinoシミュレータ](https://www.tinkercad.com/learn/project-gallery;collectionId=OIYJ88OJ3OPN3EA)
