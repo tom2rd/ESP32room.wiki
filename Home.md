@@ -14,3 +14,5 @@ ESP32 で　わかりやすく書かれているドキュメント類を集め�
 *[C++/C言語](https://garretlab.web.fc2.com/arduino/clang/)このCやC++の解説もいいです。型変換とかも詳しく乗っています。
 
 *[本家Arduinoリファレンス](https://www.arduino.cc/reference/en/)
+
+*[ThinkerCadでのArduinoシミュレータ](https://www.tinkercad.com/things/fPVA5aitvQZ-dazzling-duup/editel?tenant=circuits)
